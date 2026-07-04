@@ -34,6 +34,7 @@ class BookDescription : Fragment()  {
     }
 
     fun changeDescription(index: Int){
+
         bookIndex = index
         binding.tvDescription.text = arrBookDesc[bookIndex]
         println("BOOK INDEX = $bookIndex")

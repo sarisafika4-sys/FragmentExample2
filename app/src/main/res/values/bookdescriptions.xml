@@ -11,4 +11,5 @@
             """Minimum Android Programming is the book that got me started. I wrote in an age when even the Eclipse ADT doesn't exist yet. So, this means you'll use the Android SDK in all the glory of the CLI tools"""
         </item>
     </string-array>
+
 </resources>

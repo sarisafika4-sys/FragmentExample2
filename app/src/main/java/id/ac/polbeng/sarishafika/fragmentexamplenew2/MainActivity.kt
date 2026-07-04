@@ -6,6 +6,7 @@ import id.ac.polbeng.sarishafika.fragmentexamplenew2.databinding.ActivityMainBin
 
 class MainActivity : AppCompatActivity(), Coordinator  {
 
+
     private lateinit var binding: ActivityMainBinding
     private lateinit var fragBookDescription: BookDescription
     private lateinit var fragBookTitle: BookTitle
